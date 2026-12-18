@@ -1,8 +1,10 @@
-# voca
+# Voca
 
-> Windows push-to-talk dictation prototype powered by Sarvam Saaras.
+> System-wide voice typing for Indian languages on Windows. Hold a key, speak in Hindi, Kannada, Tamil, Telugu, Hinglish or any of 20+ languages, release, and the text lands in whatever app you are in. Powered by Sarvam Saaras.
 
-**Demo:** https://x.com/AnanNo_11/status/2072590289823494479?s=20
+[![Voca demo](docs/demo.gif)](https://ananyap1119.github.io/demo/voca.mp4)
+
+**[Watch the 1-minute demo](https://ananyap1119.github.io/demo/voca.mp4)** · [Download for Windows](https://github.com/ananyap1119/voca/releases) · [demo thread on X](https://x.com/AnanNo_11/status/2072590289823494479)
 
 **Status:** v0.2 — Windows BYO-key release.
 
